@@ -1,0 +1,3 @@
+jango>=5.0
+Pillow
+psycopg2-binary
